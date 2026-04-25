@@ -1,0 +1,11 @@
+{
+  "name": "raft-shared-json-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Five-service shared JSON store with leader election and replication implemented from scratch.",
+  "scripts": {
+    "start": "node cluster.js",
+    "service": "node service.js",
+    "client": "node client.js"
+  }
+}
